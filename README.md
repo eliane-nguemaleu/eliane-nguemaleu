@@ -1,4 +1,4 @@
-# Éliane Nguemaleu, ing.
+![Éliane Nguemaleu, ing. · Operations Research · Mathematical Optimization · Decision Science](assets/eliane-signature.png)
 
 **Industrial engineer · Operations research · Québec, Canada**
 
