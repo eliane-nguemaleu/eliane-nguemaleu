@@ -1,8 +1,12 @@
-![Éliane Nguemaleu, ing. · Operations Research · Mathematical Optimization · Decision Science](assets/eliane-signature.png)
+<h1 align="center">Éliane Nguemaleu, ing.</h1>
 
-**Industrial engineer · Operations research · Québec, Canada**
+<p align="center"><strong>Operations Research · Mathematical Optimization · Decision Science</strong></p>
 
-I build optimization models and decision-support tools for production and supply chain planning. My work in production planning, demand forecasting and procurement analytics shapes the questions I ask in research. Which constraints change the plan? What does a policy cost? How can a planner act on the results?
+<p align="center">
+  <img src="assets/linkedin-banner.jpg" width="78%" alt="A gold route across a teal topographic network">
+</p>
+
+I’m an industrial engineer based in Québec, Canada. I build optimization models and decision-support tools for production and supply chain planning. My work in production planning, demand forecasting and procurement analytics shapes the questions I ask in research. Which constraints change the plan? What does a policy cost? How can a planner act on the results?
 
 ## Selected work
 
