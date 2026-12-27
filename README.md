@@ -1,16 +1,21 @@
-## Hi there 👋
+# Éliane Nguemaleu, ing.
 
-<!--
-**eliane-nguemaleu/eliane-nguemaleu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Industrial engineer · Operations research · Québec, Canada**
 
-Here are some ideas to get you started:
+I build optimization models and decision-support tools for production and supply chain planning. My work in production planning, demand forecasting and procurement analytics shapes the questions I ask in research. Which constraints change the plan? What does a policy cost? How can a planner act on the results?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+### Fleet routing and carrier scheduling
+
+**2nd place, solo entry · AIMMS–MOPTA 2026**
+
+For the Interfor challenge, I modeled how to split 1,000 lumber deliveries between a dedicated fleet and the open market. I used AIMMS and CPLEX to plan weekly routes, then Python to translate those routes into order assignments. In one scenario, relaxing the final return-leg limit shifted 50 deliveries onto the fleet and reduced modeled costs by about $9,600 over two weeks.
+
+### Greenhouse production planning
+
+**M.Sc. research · Université Laval**
+
+I study how electricity tariffs and production constraints affect planting and harvest schedules. My research combines energy simulation with mixed-integer optimization using Python, AMPL and Gurobi.
+
+[Read the GOL 2026 paper on Springer](https://doi.org/10.1007/978-3-032-29680-1_19) · [Connect on LinkedIn](https://www.linkedin.com/in/%C3%A9liane-nguemaleu-ing-b74a25101/)
