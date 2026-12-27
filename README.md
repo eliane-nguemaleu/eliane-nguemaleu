@@ -8,7 +8,7 @@ I’m an industrial engineer based in Québec, Canada. I build optimization mode
 
 **2nd place, solo entry · AIMMS–MOPTA 2026**
 
-For the Interfor challenge, I modeled how to split 1,000 lumber deliveries between a dedicated fleet and the open market. I used AIMMS and CPLEX to plan weekly routes, then Python to translate those routes into order assignments. I examined how the minimum weekly revenue guarantee and the return-leg distance limit affected fleet use.
+For the Interfor challenge, I modeled how to split 1,000 lumber deliveries between a dedicated fleet and the open market. I used AIMMS and CPLEX to plan weekly routes, then Python to translate those routes into order assignments. In one scenario, relaxing the final return-leg limit shifted 50 deliveries onto the fleet and reduced modeled costs by about $9,600 over two weeks.
 
 ### Greenhouse production planning
 
